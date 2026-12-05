@@ -1,0 +1,6 @@
+{
+  "name": "RenalAtlas 3D – Human Urinary System",
+  "description": "Interactive bilingual (Arabic & English) 3D anatomy, nephron physiology, histology, and clinical atlas of the human urinary system. Created by students of Borg El Arab Technological University, Faculty of Health Sciences, Healthcare Department.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
